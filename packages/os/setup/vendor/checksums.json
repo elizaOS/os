@@ -3,19 +3,19 @@
   "platform-tools": {
     "darwin": {
       "url": "https://dl.google.com/android/repository/platform-tools-latest-darwin.zip",
-      "sha256": "ee39ad5967e95c2a07f04dbcbde96b1a0c916ba376096db5d2f498b7727a5d1d",
+      "sha256": "df21339b9371fef9b19264404338dc686f59a88a1dce634b963da344909001d6",
       "size": null,
       "updated": null
     },
     "linux": {
       "url": "https://dl.google.com/android/repository/platform-tools-latest-linux.zip",
-      "sha256": "d230f13842f60f782a8645f9c813f8f845bf36089ea7289f28c48f17979313f1",
+      "sha256": "214548146cadb2ca3508143d8a1d4be4c59de5bb837253e3ede89ed74cf450d1",
       "size": null,
       "updated": null
     },
     "win32": {
       "url": "https://dl.google.com/android/repository/platform-tools-latest-windows.zip",
-      "sha256": "45f4d63113e895ebde0c90f194099a4676b6ac653bd28d54314a9e022bbc1a99",
+      "sha256": "89d108360a3bf2924d3bea837239edaccc22fd6ff5befd3787c4348a9fe4f09d",
       "size": null,
       "updated": null
     }
@@ -64,5 +64,5 @@
       }
     }
   },
-  "last-updated": "2026-08-23T00:05:23Z"
+  "last-updated": "2026-12-06T00:03:18Z"
 }
